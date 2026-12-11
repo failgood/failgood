@@ -25,7 +25,7 @@ dependencies {
     )
 
     implementation("com.adarshr:gradle-test-logger-plugin:4.0.0")
-    implementation("com.ncorti.ktfmt.gradle:plugin:0.24.0") {
+    implementation("com.ncorti.ktfmt.gradle:plugin:0.29.0") {
         exclude(group = "org.jetbrains.kotlin")
     }
     implementation("info.solidsoft.gradle.pitest:gradle-pitest-plugin:1.19.0")

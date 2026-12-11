@@ -29,7 +29,7 @@ dependencies {
         exclude(group = "org.jetbrains.kotlin")
     }
     implementation("info.solidsoft.gradle.pitest:gradle-pitest-plugin:1.19.0")
-    implementation("com.github.ben-manes:gradle-versions-plugin:0.52.0")
+    implementation("com.github.ben-manes:gradle-versions-plugin:0.54.0")
 
     // Test dependencies
     testImplementation(gradleTestKit())

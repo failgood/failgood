@@ -7,7 +7,7 @@ pluginManagement {
     }
 }
 
-plugins { id("org.jetbrains.kotlin.jvm") version "2.1.21" apply false }
+plugins { id("org.jetbrains.kotlin.jvm") version "2.5.0" apply false }
 
 dependencyResolutionManagement { repositories { mavenCentral() } }
 

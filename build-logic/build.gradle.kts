@@ -4,7 +4,7 @@ plugins {
     `kotlin-dsl-precompiled-script-plugins` apply false
     embeddedKotlin("jvm")
     embeddedKotlin("plugin.power-assert")
-    id("com.ncorti.ktfmt.gradle") version "0.24.0"
+    id("com.ncorti.ktfmt.gradle") version "0.29.0"
     id("com.adarshr.test-logger") version "4.0.0"
     idea
 }
